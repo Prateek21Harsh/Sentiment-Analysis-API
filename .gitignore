@@ -1,0 +1,22 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Model files (large binary files)
+model/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
